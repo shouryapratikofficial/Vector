@@ -38,6 +38,7 @@ function updateUnvisitedNeighbors(node, grid, finishNode) {
 
 function calculateHeuristic(node, finishNode) {
     // Manhattan distance
+   //test change for new code guardian
     return Math.abs(node.col - finishNode.col) + Math.abs(node.row - finishNode.row);
 }
 
